@@ -1,0 +1,12 @@
+{
+  "name": "pptx-preview",
+  "displayName": "PPTX Preview",
+  "version": "1.0.0",
+  "description": "Preview local PowerPoint (.pptx) decks directly inside Antigravity 2.0 with thumbnails, speaker notes, full-text search, live auto-reload, and presentation mode.",
+  "logo": "assets/logo.svg",
+  "suggestedPrompts": [
+    "Preview the PowerPoint presentation in this workspace",
+    "Open the latest .pptx file in PPTX Preview and summarize its slides",
+    "Check the slide layout and speaker notes of my .pptx deck"
+  ]
+}

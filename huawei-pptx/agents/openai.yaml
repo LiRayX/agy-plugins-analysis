@@ -1,0 +1,5 @@
+interface:
+  display_name: "HUAWEI-PPTX"
+  short_description: "用华为红配色和可编辑图表制作技术方案、项目评审与工作汇报 PPTX"
+  brand_color: "#B5333B"
+  default_prompt: "用 $huawei-pptx 把这份参考资料做成华为红风格的可编辑 PowerPoint，图表和技术要点放在同一页。"

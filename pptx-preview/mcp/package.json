@@ -1,0 +1,14 @@
+{
+  "name": "pptx-preview-mcp",
+  "version": "1.0.0",
+  "type": "module",
+  "private": true,
+  "dependencies": {
+    "@modelcontextprotocol/sdk": "latest",
+    "@modelcontextprotocol/ext-apps": "latest",
+    "zod": "^4.2.0"
+  },
+  "devDependencies": {
+    "esbuild": "^0.25.0"
+  }
+}

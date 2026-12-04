@@ -1,0 +1,11 @@
+{
+  "mcpServers": {
+    "viewer": {
+      "command": "/home/lastweek/.nvm/versions/node/v24.11.1/bin/node",
+      "args": [
+        "${PLUGIN_ROOT}/mcp/server.mjs",
+        "--data_dir=${PLUGIN_DATA}"
+      ]
+    }
+  }
+}
